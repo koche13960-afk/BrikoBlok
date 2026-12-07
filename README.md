@@ -10,7 +10,7 @@ Jeu de construction de briques en 3D, dans le navigateur, installable comme une 
 
 ## Jouer
 
-Ouvre la page GitHub Pages du dépôt. Sur téléphone, dans le menu du navigateur, choisis
+Ouvre https://koche13960-afk.github.io/BrikoBlok/ Sur téléphone, dans le menu du navigateur, choisis
 « Ajouter à l'écran d'accueil » (ou « Installer l'appli ») : BrikoBloc s'ouvre alors en plein écran,
 avec son icône, et marche même hors ligne après un premier lancement.
 
